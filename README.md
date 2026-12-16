@@ -2,7 +2,7 @@
 
 ~~~text
 root@heitor:~# whoami
-Heitor | CyberSec Student | Linux, Cloud & Defensive Security enthusiast.
+Heitor | CyberSec Student | Linux, Cloud & Blue Team enthusiast.
 ~~~
 
 ### Technologies & Tools
