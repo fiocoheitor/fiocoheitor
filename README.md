@@ -5,7 +5,7 @@ root@heitor:~# whoami
 Heitor | CyberSec Student | Linux, Cloud & Blue Team enthusiast.
 ~~~
 
-### Technologies & Tools
+### Tech & Tools
 
 **OS:**
 
